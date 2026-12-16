@@ -5,49 +5,49 @@
       "version": "2026-12-16",
       "canales_total": 135,
       "canales_produccion": 0,
-      "ok": 107,
-      "no_verificable": 21,
-      "dudoso": 5,
-      "caido": 2,
+      "ok": 110,
+      "no_verificable": 19,
+      "dudoso": 3,
+      "caido": 3,
       "bytes_produccion": 172
     },
     "MX": {
       "version": "2026-12-16",
       "canales_total": 175,
       "canales_produccion": 0,
-      "ok": 109,
+      "ok": 112,
       "no_verificable": 39,
-      "dudoso": 2,
-      "caido": 25,
+      "dudoso": 1,
+      "caido": 23,
       "bytes_produccion": 172
     },
     "AR": {
       "version": "2026-12-16",
       "canales_total": 189,
       "canales_produccion": 0,
-      "ok": 138,
+      "ok": 139,
       "no_verificable": 32,
       "dudoso": 4,
-      "caido": 15,
+      "caido": 14,
       "bytes_produccion": 172
     },
     "ES": {
       "version": "2026-12-16",
       "canales_total": 255,
       "canales_produccion": 0,
-      "ok": 199,
-      "no_verificable": 47,
+      "ok": 202,
+      "no_verificable": 45,
       "dudoso": 5,
-      "caido": 4,
+      "caido": 3,
       "bytes_produccion": 172
     },
     "PE": {
       "version": "2026-12-16",
       "canales_total": 180,
       "canales_produccion": 0,
-      "ok": 150,
+      "ok": 153,
       "no_verificable": 12,
-      "dudoso": 5,
+      "dudoso": 2,
       "caido": 13,
       "bytes_produccion": 172
     },
@@ -55,20 +55,20 @@
       "version": "2026-12-16",
       "canales_total": 200,
       "canales_produccion": 0,
-      "ok": 173,
-      "no_verificable": 9,
-      "dudoso": 5,
-      "caido": 13,
+      "ok": 176,
+      "no_verificable": 8,
+      "dudoso": 2,
+      "caido": 14,
       "bytes_produccion": 172
     },
     "EC": {
       "version": "2026-12-16",
       "canales_total": 82,
       "canales_produccion": 0,
-      "ok": 65,
-      "no_verificable": 11,
-      "dudoso": 2,
-      "caido": 4,
+      "ok": 67,
+      "no_verificable": 9,
+      "dudoso": 1,
+      "caido": 5,
       "bytes_produccion": 172
     },
     "VE": {
@@ -82,6 +82,6 @@
       "bytes_produccion": 172
     }
   },
-  "generado": "2026-12-16T01:54:35.319Z",
+  "generado": "2026-12-16T16:42:14.051Z",
   "contacto_retiro": "soportepaulstreamtv@gmail.com"
 }
