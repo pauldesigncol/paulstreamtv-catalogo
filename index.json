@@ -2,67 +2,67 @@
   "esquema": 1,
   "paises": {
     "CO": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 135,
       "canales_produccion": 0,
       "ok": 110,
-      "no_verificable": 19,
-      "dudoso": 3,
+      "no_verificable": 20,
+      "dudoso": 2,
       "caido": 3,
       "bytes_produccion": 172
     },
     "MX": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 175,
       "canales_produccion": 0,
-      "ok": 112,
+      "ok": 109,
       "no_verificable": 39,
-      "dudoso": 1,
+      "dudoso": 4,
       "caido": 23,
       "bytes_produccion": 172
     },
     "AR": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 189,
       "canales_produccion": 0,
-      "ok": 139,
-      "no_verificable": 32,
-      "dudoso": 4,
-      "caido": 14,
+      "ok": 143,
+      "no_verificable": 29,
+      "dudoso": 2,
+      "caido": 15,
       "bytes_produccion": 172
     },
     "ES": {
-      "version": "2026-12-16",
-      "canales_total": 255,
+      "version": "2026-12-17",
+      "canales_total": 256,
       "canales_produccion": 0,
-      "ok": 202,
+      "ok": 205,
       "no_verificable": 45,
-      "dudoso": 5,
+      "dudoso": 3,
       "caido": 3,
       "bytes_produccion": 172
     },
     "PE": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 180,
       "canales_produccion": 0,
-      "ok": 153,
+      "ok": 151,
       "no_verificable": 12,
-      "dudoso": 2,
+      "dudoso": 4,
       "caido": 13,
       "bytes_produccion": 172
     },
     "CL": {
-      "version": "2026-12-16",
-      "canales_total": 200,
+      "version": "2026-12-17",
+      "canales_total": 201,
       "canales_produccion": 0,
-      "ok": 176,
-      "no_verificable": 8,
-      "dudoso": 2,
+      "ok": 173,
+      "no_verificable": 7,
+      "dudoso": 7,
       "caido": 14,
       "bytes_produccion": 172
     },
     "EC": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 82,
       "canales_produccion": 0,
       "ok": 67,
@@ -72,16 +72,16 @@
       "bytes_produccion": 172
     },
     "VE": {
-      "version": "2026-12-16",
+      "version": "2026-12-17",
       "canales_total": 83,
       "canales_produccion": 0,
-      "ok": 54,
-      "no_verificable": 14,
+      "ok": 61,
+      "no_verificable": 7,
       "dudoso": 4,
       "caido": 11,
       "bytes_produccion": 172
     }
   },
-  "generado": "2026-12-16T16:42:14.051Z",
+  "generado": "2026-12-17T12:23:38.953Z",
   "contacto_retiro": "soportepaulstreamtv@gmail.com"
 }
